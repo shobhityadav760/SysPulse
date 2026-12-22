@@ -34,6 +34,9 @@ sudo systemctl enable --now health-report.timer
 systemctl list-timers health-report.timer
 ```
 
+## EC2 Verification Screenshot
+![SysPulse EC2 smoke test output](docs/screenshots/ec2-verify-smoke-test.png)
+
 ## Interview Talking Points
 1. **`systemd` timers vs. `cron`:**  
    Timers integrate with `journald`, support `Persistent=true` (catch up missed runs after downtime), allow resource/security sandboxing, and are easier to monitor via `systemctl list-timers`.
