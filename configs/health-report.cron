@@ -1,0 +1,6 @@
+# /etc/cron.d/rhcsa-health-report
+# Runs daily at 13:30 local time (matching PDF Q4a) and logs status via logger
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+30 13 * * * root /usr/local/bin/health-report.sh --report-dir /var/log/rhcsa-health --log-journal

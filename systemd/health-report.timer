@@ -1,0 +1,10 @@
+[Unit]
+Description=Run RHCSA System Health Report daily at 13:30
+
+[Timer]
+OnCalendar=*-*-* 13:30:00
+Persistent=true
+RandomizedDelaySec=60
+
+[Install]
+WantedBy=timers.target
